@@ -2,7 +2,7 @@ Primeiros passos para começar a utilizar o HTML5, vamos analisar o código font
 
 <p align="center"><img src="https://github.com/jefersonrl/TPI-I/blob/master/img/html.png"></p>
 
-Após compreender a estrutura básica de uma página HTML, vamos trabalhar com outras **<TAGS>**:
+Após compreender a estrutura básica de uma página HTML, vamos conhecer outras **TAGS**:
 
 <H1>TÍTULO H1</H1>
 <H2>TITULO H2</H2>
