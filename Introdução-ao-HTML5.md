@@ -12,3 +12,6 @@ Após compreender a estrutura básica de uma página HTML, vamos conhecer outras
 <H3>TÍTULO H3</H3>
 <H4>TÍTULO H4</H4>
 <H5>TÍTULO H5</H5>
+
+### Descrição de um site no Google
+<p align="center"><img src="https://github.com/jefersonrl/TPI-I/blob/master/img/cps-google.png"></p>
