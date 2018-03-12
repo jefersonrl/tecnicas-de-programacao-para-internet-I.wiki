@@ -8,6 +8,6 @@ Após compreender a estrutura básica de uma página HTML, vamos conhecer outras
 
 <p align="center"><img src="https://github.com/jefersonrl/TPI-I/blob/master/img/h1.png"></p>
 
-## Description GOOGLE
+## GOOGLE - Buscador
 
 <p align="center"><img src="https://github.com/jefersonrl/TPI-I/blob/master/img/cps-google.png"></p>
