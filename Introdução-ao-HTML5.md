@@ -6,3 +6,6 @@ Após compreender a estrutura básica de uma página HTML, vamos conhecer outras
 
 <H1>TÍTULO H1</H1> (Estrutura utilizada para indexação de título no mecanismo de busca do Google, assunto que será abordado mais adiante)
 <H2>TÍTULO H2</H2>
+<H3>TÍTULO H3</H3>
+<H4>TÍTULO H4</H4>
+<H5>TÍTULO H5</H5>
